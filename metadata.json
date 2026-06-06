@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Orvix Cinematic Digital Agency",
+  "description": "A premium, futuristic, immersive web experience for Orvix, a high-end creative digital agency. Ultra-dark futuristic luxury with WebGL particles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
